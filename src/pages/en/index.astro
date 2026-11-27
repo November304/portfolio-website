@@ -83,6 +83,14 @@ const projects = await getCollection("blog", (entry) => {
                         >
                             Download My CV
                         </a>
+
+                        <a 
+                            href="/portfolio-website/CVNP-fr.pdf" 
+                            download 
+                            class="mt-2 px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600"
+                        >
+                            Download My CV (in French)
+                        </a>
                         
                         <div class="flex gap-3 mt-4">
                             <a 
@@ -125,74 +133,26 @@ const projects = await getCollection("blog", (entry) => {
                     </div>
                 </div>
                 
-                <!-- Password-protected section -->
-                <div class="mt-12 max-w-4xl mx-auto bg-white p-8 rounded-lg shadow-md">
-                    <h3 class="text-2xl font-bold mb-4 text-center">Protected Area</h3>
-                    <div id="protected-section" class="text-center">
-                        <p class="text-gray-600 mb-4">This section contains the elevator pitch and interviews. Please enter the password to access it.</p>
-                        <input 
-                            type="password" 
-                            id="password-input" 
-                            placeholder="Password"
-                            class="px-4 py-2 border border-gray-300 rounded mb-4 w-64"
-                        />
-                        <button 
-                            id="unlock-btn"
-                            class="px-6 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 ml-2"
-                        >
-                            Unlock
-                        </button>
-                        <p id="error-msg" class="text-red-500 mt-2 hidden">Incorrect password</p>
-                    </div>
-                    <div id="protected-content" class="hidden">
-                        <div class="mb-6">
-                            <h4 class="text-xl font-semibold mb-3">Elevator Pitch</h4>
-                            <div class="flex justify-center rounded-lg overflow-hidden shadow-md">
-                                <iframe 
-                                    width="100%" 
-                                    height="315" 
-                                    src="https://www.youtube.com/embed/YYhO1xniIws" 
-                                    title="Elevator Pitch"
-                                    frameborder="0" 
-                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                    allowfullscreen
-                                >
-                                </iframe>
-                            </div>
-                        </div>
-                        <div>
-                            <h4 class="text-xl font-semibold mb-3">Professional Interviews</h4>
-                            <p class="text-gray-700 text-justify mb-4">
-                                I had the opportunity to interview three professionals with different backgrounds. These exchanges helped me understand that the professional world is mainly composed of opportunities and that career paths are never linear.
-                            </p>
-                            
-                            <div class="space-y-4">
-                                <div class="bg-gray-50 p-4 rounded-lg">
-                                    <h5 class="font-semibold text-lg mb-2">Jérémy C. - IT Manager</h5>
-                                    <p class="text-sm text-gray-600 italic mb-2">*The individual requested not to disclose personal information</p>
-                                    <p class="text-sm text-gray-700 mb-2"><strong>Education:</strong> Engineering studies at CNAM</p>
-                                    <p class="text-sm text-gray-700 mb-2"><strong>Current position:</strong> IT Manager in a small company</p>
-                                    <p class="text-sm text-gray-700"><strong>Role:</strong> Software development, database administration, technology watch, and management of a team of 4 developers</p>
-                                </div>Responsibilities
-                                
-                                <div class="bg-gray-50 p-4 rounded-lg">
-                                    <h5 class="font-semibold text-lg mb-2">Philippe Oulie - Lead Developer</h5>
-                                    <p class="text-sm text-gray-700 mb-2"><strong>Education:</strong> DUT in Statistics</p>
-                                    <p class="text-sm text-gray-700 mb-2"><strong>Career path:</strong> Thanks to a recruitment opportunity, he started as a COBOL developer at INFORSUD, a company acquired by Sopra Steria in 2003</p>
-                                    <p class="text-sm text-gray-700 mb-2"><strong>Current position:</strong> Lead Developer at Sopra Steria</p>
-                                    <p class="text-sm text-gray-700"><strong>Role:</strong> Expert in COBOL and associated technologies, he has deep knowledge of the client and their needs. He mentors and guides other developers on the team through his extensive experience.</p>
-                                </div>
-                                
-                                <div class="bg-gray-50 p-4 rounded-lg">
-                                    <h5 class="font-semibold text-lg mb-2">Nabil Hanine - Enterprise Architect</h5>
-                                    <p class="text-sm text-gray-700 mb-2"><strong>Education:</strong> Master's degree in MIAGE</p>
-                                    <p class="text-sm text-gray-700 mb-2"><strong>Career path:</strong> Started as a project manager at CIRSO</p>
-                                    <p class="text-sm text-gray-700 mb-2"><strong>Evolution:</strong> Became an enterprise architect in 2017</p>
-                                    <p class="text-sm text-gray-700"><strong>Role:</strong> Designs and oversees the overall architecture of the company's information systems. He defines technical standards, ensures consistency across different systems, and leads the organization's digital transformation.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+            </div>
+
+            <div class="max-w-4xl mx-auto mt-12 pt-8 border-t border-gray-300">
+                <h3 class="text-2xl font-bold mb-2 text-center">Career Evolution Plan</h3>
+                <p class="text-gray-700 mb-4 text-center">
+                    My five-year plan (2026–2031) and my application for an exchange semester at Polytechnique Montréal.
+                </p>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <a href="/portfolio-website/CEP.pdf" download
+                    class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600">
+                        Career Evolution Plan (slides)
+                    </a>
+                    <a href="/portfolio-website/Cover_letter_EN.pdf" download
+                    class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600">
+                        Cover Letter (EN)
+                    </a>
+                    <a href="/portfolio-website/Cover_Letter_FR.pdf" download
+                    class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600">
+                        Lettre de motivation (FR)
+                    </a>
                 </div>
             </div>
         </section>
@@ -327,9 +287,9 @@ const projects = await getCollection("blog", (entry) => {
                         <p class="text-gray-700 mb-4">I am particularly interested in the following three universities for their courses in computer science and software engineering:</p>
                         <div class="space-y-4">
                             <div class="bg-gray-50 p-4 rounded">
-                                <p class="font-semibold text-lg mb-2">🇨🇦 Concordia University - Canada</p>
-                                <p class="text-sm text-gray-700"><strong>Specialty:</strong> Computer Science and Software Engineering (CSSE)</p>
-                                <p class="text-sm text-gray-600 mt-1">Renowned program with a strong focus on software engineering and application development.</p>
+                                <p class="font-semibold text-lg mb-2">🇨🇦 Polytech Montreal - Canada</p>
+                                <p class="text-sm text-gray-700"><strong>Specialty:</strong> Software Engineering and Systems</p>
+                                <p class="text-sm text-gray-600 mt-1">Renowned program with a strong focus on software engineering and systems.</p>
                             </div>
                             <div class="bg-gray-50 p-4 rounded">
                                 <p class="font-semibold text-lg mb-2">🇳🇴 Norges Teknisk-Naturvitenskapelige Universitet (NTNU) - Norway</p>
